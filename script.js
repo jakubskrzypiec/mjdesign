@@ -70,17 +70,80 @@ if (!reducedMotion) {
 
 // Galerie — lokalne pliki, bez zależności od zewnętrznych serwerów.
 const galleries = {
-  1: {
-    title: 'Elegancja',
-    images: ['elegancja-1.webp', 'elegancja-2.webp', 'elegancja-3.webp', 'elegancja-4.webp']
+  "1": {
+    "title": "Saska Kępa",
+    "images": [
+      "realizacje/saska-kepa-01.webp",
+      "realizacje/saska-kepa-02.webp",
+      "realizacje/saska-kepa-03.webp",
+      "realizacje/saska-kepa-04.webp",
+      "realizacje/saska-kepa-05.webp",
+      "realizacje/saska-kepa-06.webp",
+      "realizacje/saska-kepa-07.webp",
+      "realizacje/saska-kepa-08.webp",
+      "realizacje/saska-kepa-09.webp"
+    ],
+    "alts": [
+      "Salon z zieloną sofą, ceglaną ścianą i biblioteczką",
+      "Otwarta strefa dzienna z widokiem na kuchnię i jadalnię",
+      "Jadalnia z okrągłym drewnianym stołem przy kuchni",
+      "Fotel w kratę i drewniane zabudowy w salonie",
+      "Sypialnia ze wzorzystą tapetą i drewnianą ławką",
+      "Łazienka z prysznicem i płytkami o geometrycznym wzorze",
+      "Strefa umywalki i prysznica w szarej łazience",
+      "Jasna łazienka z okrągłym lustrem i wzorzystą podłogą",
+      "Gabinet z biurkiem przy oknie, sofą i tapetą w kratę"
+    ]
   },
-  2: {
-    title: 'Koncept',
-    images: ['koncept-1.webp', 'koncept-2.webp', 'koncept-3.webp']
+  "2": {
+    "title": "Mokotów — kamienica",
+    "images": [
+      "realizacje/mokotow-01.webp",
+      "realizacje/mokotow-02.webp",
+      "realizacje/mokotow-03.webp",
+      "realizacje/mokotow-04.webp",
+      "realizacje/mokotow-05.webp",
+      "realizacje/mokotow-06.webp",
+      "realizacje/mokotow-07.webp",
+      "realizacje/mokotow-08.webp",
+      "realizacje/mokotow-09.webp"
+    ],
+    "alts": [
+      "Salon i jadalnia z podłogą w jodełkę oraz kolorowym dywanem",
+      "Drewniany stół i niebieskie krzesła na tle jasnej kuchni",
+      "Szara sofa, zielony fotel i kolorowy dywan w salonie",
+      "Detal jadalni z drewnianymi i niebieskimi krzesłami",
+      "Lampa i kwiaty na parapecie w salonie",
+      "Hol z roślinną tapetą, komodą i wysokim lustrem",
+      "Łazienka z drewnianą szafką i okrągłym lustrem",
+      "Umywalka na tle tapety z roślinnym wzorem",
+      "Sypialnia z białą sztukaterią, drewnianym biurkiem i zasłonami"
+    ]
   },
-  3: {
-    title: 'Nowoczesny',
-    images: ['nowoczesny-1.webp', 'nowoczesny-2.webp', 'nowoczesny-3.webp', 'nowoczesny-4.webp']
+  "3": {
+    "title": "Bohema — Praga Północ",
+    "images": [
+      "realizacje/bohema-01.webp",
+      "realizacje/bohema-02.webp",
+      "realizacje/bohema-03.webp",
+      "realizacje/bohema-04.webp",
+      "realizacje/bohema-05.webp",
+      "realizacje/bohema-06.webp",
+      "realizacje/bohema-07.webp",
+      "realizacje/bohema-08.webp",
+      "realizacje/bohema-09.webp"
+    ],
+    "alts": [
+      "Salon z jasną sofą, zielonym fotelem i roślinną tapetą",
+      "Lustrzana zabudowa odbijająca salon i zieloną ścianę",
+      "Jadalnia z czerwonymi krzesłami przy oknie",
+      "Detal jasnej sofy, roślin i drewnianych listew",
+      "Sypialnia z granatowym zagłówkiem i ścianą za łóżkiem",
+      "Detal sypialni ze złotą lampą i stolikiem przy łóżku",
+      "Kuchnia z drewnianymi frontami, szarym blatem i czarnymi akcentami",
+      "Detal kuchni z drewnianymi deskami i słojem cytryn",
+      "Łazienka z zielonymi płytkami i okrągłym lustrem"
+    ]
   }
 };
 
@@ -97,6 +160,7 @@ let activeGallery = 1;
 let activeIndex = 0;
 let lastTrigger = null;
 let galleryTouchStart = 0;
+let gallerySwapTimer = 0;
 
 function getActiveImages() {
   return galleries[activeGallery]?.images || [];
@@ -119,9 +183,10 @@ function renderThumbs() {
     const button = document.createElement('button');
     button.type = 'button';
     button.className = index === activeIndex ? 'active' : '';
-    button.setAttribute('aria-label', `Pokaż zdjęcie ${index + 1}`);
+    button.setAttribute('aria-label', `Pokaż zdjęcie ${index + 1}: ${galleries[activeGallery].alts[index]}`);
+    if (index === activeIndex) button.setAttribute('aria-current', 'true');
     const img = document.createElement('img');
-    img.src = src;
+    img.src = src.replace('.webp', '-preview.webp');
     img.alt = '';
     img.loading = 'lazy';
     button.appendChild(img);
@@ -134,6 +199,7 @@ function renderThumbs() {
 }
 
 function updateGallery(animate = false) {
+  clearTimeout(gallerySwapTimer);
   const gallery = galleries[activeGallery];
   const images = gallery?.images || [];
   const src = images[activeIndex];
@@ -142,11 +208,15 @@ function updateGallery(animate = false) {
   if (animate && !reducedMotion) galleryImage.classList.add('is-changing');
   const swap = () => {
     galleryImage.src = src;
-    galleryImage.alt = `${gallery.title} — ujęcie ${activeIndex + 1}`;
+    galleryImage.alt = gallery.alts[activeIndex];
     galleryCurrent.textContent = String(activeIndex + 1).padStart(2, '0');
     galleryTotal.textContent = String(images.length).padStart(2, '0');
-    galleryCaption.textContent = `${gallery.title} · ujęcie ${String(activeIndex + 1).padStart(2, '0')}`;
-    [...galleryThumbs.children].forEach((el, i) => el.classList.toggle('active', i === activeIndex));
+    galleryCaption.textContent = `${gallery.title} · ${gallery.alts[activeIndex]}`;
+    [...galleryThumbs.children].forEach((el, i) => {
+      el.classList.toggle('active', i === activeIndex);
+      if (i === activeIndex) el.setAttribute('aria-current', 'true');
+      else el.removeAttribute('aria-current');
+    });
     galleryThumbs.children[activeIndex]?.scrollIntoView({
       behavior: reducedMotion ? 'auto' : 'smooth',
       inline: 'center',
@@ -155,20 +225,22 @@ function updateGallery(animate = false) {
     preloadAround();
   };
 
-  if (animate && !reducedMotion) setTimeout(swap, 100);
+  if (animate && !reducedMotion) gallerySwapTimer = setTimeout(swap, 100);
   else swap();
 }
 
 galleryImage?.addEventListener('load', () => galleryImage.classList.remove('is-changing'));
 
 function openGallery(number, trigger) {
+  if (!modal || !galleries[Number(number)]) return;
   activeGallery = Number(number);
   activeIndex = 0;
   lastTrigger = trigger;
+  document.getElementById('galleryTitle').textContent = galleries[activeGallery].title;
   renderThumbs();
   updateGallery(false);
   modal?.classList.add('open');
-  modal?.setAttribute('aria-hidden', 'false');
+  modal.showModal();
   body.classList.add('gallery-open');
   /* Ogniskujemy okno, a nie krzyzyk - inaczej po otwarciu galerii
      przy krzyzyku pojawia sie ramka ogniskowania przegladarki.
@@ -177,8 +249,9 @@ function openGallery(number, trigger) {
 }
 
 function closeGallery() {
+  clearTimeout(gallerySwapTimer);
   modal?.classList.remove('open');
-  modal?.setAttribute('aria-hidden', 'true');
+  modal?.close();
   body.classList.remove('gallery-open');
   lastTrigger?.focus({ preventScroll: true });
 }
@@ -194,15 +267,19 @@ document.querySelectorAll('[data-gallery]').forEach(button => {
   button.addEventListener('click', () => openGallery(button.dataset.gallery, button));
 });
 closeBtn?.addEventListener('click', closeGallery);
+modal?.addEventListener('cancel', event => {
+  event.preventDefault();
+  closeGallery();
+});
 prevBtn?.addEventListener('click', () => moveGallery(-1));
 nextBtn?.addEventListener('click', () => moveGallery(1));
 modal?.addEventListener('click', event => {
   if (event.target === modal) closeGallery();
 });
-modal?.addEventListener('touchstart', event => {
+galleryImage?.addEventListener('touchstart', event => {
   galleryTouchStart = event.changedTouches[0]?.clientX || 0;
 }, { passive: true });
-modal?.addEventListener('touchend', event => {
+galleryImage?.addEventListener('touchend', event => {
   const end = event.changedTouches[0]?.clientX || 0;
   const delta = end - galleryTouchStart;
   if (Math.abs(delta) > 55) moveGallery(delta > 0 ? -1 : 1);
@@ -216,9 +293,18 @@ galleryThumbs?.addEventListener('wheel', event => {
 
 document.addEventListener('keydown', event => {
   if (!modal?.classList.contains('open')) return;
-  if (event.key === 'Escape') closeGallery();
-  if (event.key === 'ArrowLeft') moveGallery(-1);
-  if (event.key === 'ArrowRight') moveGallery(1);
+  if (event.key === 'Tab') {
+    const controls = [...modal.querySelectorAll('button:not([disabled])')];
+    const first = controls[0], last = controls[controls.length - 1];
+    if (event.shiftKey && (document.activeElement === first || document.activeElement === modal)) {
+      event.preventDefault(); last?.focus();
+    } else if (!event.shiftKey && document.activeElement === last) {
+      event.preventDefault(); first?.focus();
+    }
+  }
+  if (event.key === 'Escape') { event.preventDefault(); closeGallery(); }
+  if (event.key === 'ArrowLeft') { event.preventDefault(); moveGallery(-1); }
+  if (event.key === 'ArrowRight') { event.preventDefault(); moveGallery(1); }
 });
 
 // Premium micro-interactions — subtelny tilt kart na desktopie.

@@ -23,6 +23,7 @@
 <link rel="stylesheet" href="project-placeholders.css?v=20261116">
 <link rel="stylesheet" href="atelier-scenes.css?v=20261116-3">
 <link rel="stylesheet" href="statement-bands.css?v=20261116">
+<link rel="stylesheet" href="portfolio.css?v=20261201">
 </head>
 <body class="subpage client-subpage mjx-page mjx-projects light-direction">
 <div class="scroll-progress" aria-hidden="true"><span></span></div>
@@ -49,7 +50,18 @@
     </div>
   </section>
 
-<section class="mj-project-list mj-section"><div class="mj-section-head"><p class="eyebrow">REALIZACJE</p><span>PORTFOLIO / MATERIAŁY W PRZYGOTOWANIU</span></div><article class="mj-project-row"><div class="mj-project-description"><p class="eyebrow">01 / MATERIAŁY W PRZYGOTOWANIU</p><h2>Miejsce na realizację.</h2><p>Tutaj pojawi się krótki opis projektu — jego założenia, charakter i najważniejsze rozwiązania.</p></div><div class="mj-project-image mj-photo-placeholder" role="img" aria-label="Miejsce na zdjęcie realizacji 1"><span>Miejsce na zdjęcie<small>REALIZACJA 01</small></span></div></article><article class="mj-project-row"><div class="mj-project-description"><p class="eyebrow">02 / MATERIAŁY W PRZYGOTOWANIU</p><h2>Miejsce na realizację.</h2><p>Tutaj pojawi się krótki opis projektu — jego założenia, charakter i najważniejsze rozwiązania.</p></div><div class="mj-project-image mj-photo-placeholder" role="img" aria-label="Miejsce na zdjęcie realizacji 2"><span>Miejsce na zdjęcie<small>REALIZACJA 02</small></span></div></article><article class="mj-project-row"><div class="mj-project-description"><p class="eyebrow">03 / MATERIAŁY W PRZYGOTOWANIU</p><h2>Miejsce na realizację.</h2><p>Tutaj pojawi się krótki opis projektu — jego założenia, charakter i najważniejsze rozwiązania.</p></div><div class="mj-project-image mj-photo-placeholder" role="img" aria-label="Miejsce na zdjęcie realizacji 3"><span>Miejsce na zdjęcie<small>REALIZACJA 03</small></span></div></article></section>
+<section class="mj-project-list mj-section" aria-label="Zrealizowane projekty"><div class="mj-section-head"><p class="eyebrow">REALIZACJE</p><span>WNĘTRZA · WARSZAWA</span></div><article class="mj-project-row" id="saska-kepa">
+      <div class="mj-project-description"><p class="eyebrow">Warszawa · Saska Kępa</p><h2>Saska Kępa</h2><p>Cegła, drewno i głęboka zieleń budują charakter strefy dziennej. W sypialni i gabinecie pojawiają się wzorzyste tapety, miękkie tkaniny i spokojniejsze kolory.</p><button class="mj-gallery-link" type="button" data-gallery="1" aria-haspopup="dialog">Zobacz galerię <span>· 9 zdjęć</span></button></div>
+      <button class="mj-project-image" type="button" data-gallery="1" aria-haspopup="dialog" aria-label="Zobacz galerię: Saska Kępa — 9 zdjęć"><img src="realizacje/saska-kepa-01-preview.webp" srcset="realizacje/saska-kepa-01-preview.webp 800w, realizacje/saska-kepa-01.webp 1536w" sizes="(max-width: 760px) 88vw, 46vw" alt="Salon z zieloną sofą, ceglaną ścianą i biblioteczką" width="1536" height="1024" loading="lazy" decoding="async"></button>
+    </article>
+<article class="mj-project-row" id="mokotow">
+      <div class="mj-project-description"><p class="eyebrow">Warszawa · Mokotów</p><h2>Mokotów — kamienica</h2><p>Jasne wnętrze z drewnianą podłogą w jodełkę, sztukaterią i kolorowymi akcentami. Strefę dzienną dopełniają roślinne wzory, a sypialnia pozostaje stonowana i przytulna.</p><button class="mj-gallery-link" type="button" data-gallery="2" aria-haspopup="dialog">Zobacz galerię <span>· 9 zdjęć</span></button></div>
+      <button class="mj-project-image" type="button" data-gallery="2" aria-haspopup="dialog" aria-label="Zobacz galerię: Mokotów — kamienica — 9 zdjęć"><img src="realizacje/mokotow-01-preview.webp" srcset="realizacje/mokotow-01-preview.webp 800w, realizacje/mokotow-01.webp 1536w" sizes="(max-width: 760px) 88vw, 46vw" alt="Salon i jadalnia z podłogą w jodełkę oraz kolorowym dywanem" width="1536" height="1024" loading="lazy" decoding="async"></button>
+    </article>
+<article class="mj-project-row" id="bohema">
+      <div class="mj-project-description"><p class="eyebrow">Warszawa · Praga Północ</p><h2>Bohema — Praga Północ</h2><p>Zieleń, naturalne drewno i motywy roślinne łączą salon z jadalnią. Granatowa sypialnia, kuchnia w odcieniach drewna i szarości oraz zielone płytki w łazience dopełniają całość.</p><button class="mj-gallery-link" type="button" data-gallery="3" aria-haspopup="dialog">Zobacz galerię <span>· 9 zdjęć</span></button></div>
+      <button class="mj-project-image" type="button" data-gallery="3" aria-haspopup="dialog" aria-label="Zobacz galerię: Bohema — Praga Północ — 9 zdjęć"><img src="realizacje/bohema-01-preview.webp" srcset="realizacje/bohema-01-preview.webp 800w, realizacje/bohema-01.webp 1536w" sizes="(max-width: 760px) 88vw, 46vw" alt="Salon z jasną sofą, zielonym fotelem i roślinną tapetą" width="1536" height="1024" loading="lazy" decoding="async"></button>
+    </article></section>
 
 </main>
 
@@ -92,7 +104,18 @@
 
 
 
-<script src="script.js?v=20261116"></script>
+
+<dialog class="gallery-modal" id="galleryModal" aria-labelledby="galleryTitle" tabindex="-1">
+  <h2 class="portfolio-sr-only" id="galleryTitle">Galeria realizacji</h2>
+  <div class="gallery-counter" aria-live="polite" aria-atomic="true"><span id="galleryCurrent">01</span> / <span id="galleryTotal">09</span></div>
+  <button class="gallery-close" type="button" aria-label="Zamknij galerię"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+  <button class="gallery-nav gallery-prev" type="button" aria-label="Poprzednie zdjęcie"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 5-7 7 7 7"/></svg></button>
+  <figure class="gallery-stage"><img id="galleryImage" alt="" decoding="async"><figcaption id="galleryCaption"></figcaption></figure>
+  <button class="gallery-nav gallery-next" type="button" aria-label="Następne zdjęcie"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 5 7 7-7 7"/></svg></button>
+  <div class="gallery-thumbs" id="galleryThumbs" aria-label="Zdjęcia realizacji"></div>
+</dialog>
+
+<script src="script.js?v=20261201"></script>
 <script src="revision.js?v=20261116"></script>
 <script src="light-scenes.js?v=20261116"></script>
 <script src="quiet-light.js?v=20261116-3"></script>

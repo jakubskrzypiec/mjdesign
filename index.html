@@ -23,6 +23,7 @@
 <link rel="stylesheet" href="project-placeholders.css?v=20261116">
 <link rel="stylesheet" href="atelier-scenes.css?v=20261116-3">
 <link rel="stylesheet" href="statement-bands.css?v=20261116">
+<link rel="stylesheet" href="portfolio.css?v=20261201">
 </head>
 <body class="light-direction">
   <div class="scroll-progress" aria-hidden="true"><span></span></div>
@@ -92,7 +93,18 @@
     <section class="home-text-band" aria-label="Myśl o przestrzeni"><p>Każda przestrzeń powinna być spokojna w odbiorze, czytelna w układzie i naturalna w użytkowaniu.</p></section>
     <section class="mj-portfolio mj-section mj-home-projects mj-home-screen" id="realizacje">
       <div class="mj-section-head reveal"><div><p class="eyebrow">03 / WYBRANE REALIZACJE</p><h2>Wybrane realizacje.</h2></div><a class="mj-link" href="projekty.html">Wszystkie realizacje <span>↗</span></a></div>
-      <div class="mj-project-grid"><div class="mj-project mj-pending-project"><div class="mj-project-image mj-photo-placeholder" role="img" aria-label="Miejsce na zdjęcie realizacji 1"><span>Miejsce na zdjęcie<small>REALIZACJA 01</small></span></div></div><div class="mj-project mj-pending-project"><div class="mj-project-image mj-photo-placeholder" role="img" aria-label="Miejsce na zdjęcie realizacji 2"><span>Miejsce na zdjęcie<small>REALIZACJA 02</small></span></div></div><div class="mj-project mj-pending-project"><div class="mj-project-image mj-photo-placeholder" role="img" aria-label="Miejsce na zdjęcie realizacji 3"><span>Miejsce na zdjęcie<small>REALIZACJA 03</small></span></div></div><div class="mj-project mj-pending-project"><div class="mj-project-image mj-photo-placeholder" role="img" aria-label="Miejsce na zdjęcie realizacji 4"><span>Miejsce na zdjęcie<small>REALIZACJA 04</small></span></div></div></div></section>
+      <div class="mj-project-grid"><button class="mj-project" type="button" data-gallery="1" aria-haspopup="dialog" aria-label="Zobacz galerię: Saska Kępa — 9 zdjęć">
+        <span class="mj-project-image"><img src="realizacje/saska-kepa-01-preview.webp" srcset="realizacje/saska-kepa-01-preview.webp 800w, realizacje/saska-kepa-01.webp 1536w" sizes="(max-width: 760px) 88vw, 46vw" alt="Salon z zieloną sofą, ceglaną ścianą i biblioteczką" width="1536" height="1024" loading="lazy" decoding="async"></span>
+        <span class="mj-project-meta"><span><small>Warszawa · Saska Kępa</small><strong>Saska Kępa</strong></span><span class="mj-gallery-hint">Zobacz galerię</span></span>
+      </button>
+<button class="mj-project" type="button" data-gallery="2" aria-haspopup="dialog" aria-label="Zobacz galerię: Mokotów — kamienica — 9 zdjęć">
+        <span class="mj-project-image"><img src="realizacje/mokotow-01-preview.webp" srcset="realizacje/mokotow-01-preview.webp 800w, realizacje/mokotow-01.webp 1536w" sizes="(max-width: 760px) 88vw, 46vw" alt="Salon i jadalnia z podłogą w jodełkę oraz kolorowym dywanem" width="1536" height="1024" loading="lazy" decoding="async"></span>
+        <span class="mj-project-meta"><span><small>Warszawa · Mokotów</small><strong>Mokotów — kamienica</strong></span><span class="mj-gallery-hint">Zobacz galerię</span></span>
+      </button>
+<button class="mj-project" type="button" data-gallery="3" aria-haspopup="dialog" aria-label="Zobacz galerię: Bohema — Praga Północ — 9 zdjęć">
+        <span class="mj-project-image"><img src="realizacje/bohema-01-preview.webp" srcset="realizacje/bohema-01-preview.webp 800w, realizacje/bohema-01.webp 1536w" sizes="(max-width: 760px) 88vw, 46vw" alt="Salon z jasną sofą, zielonym fotelem i roślinną tapetą" width="1536" height="1024" loading="lazy" decoding="async"></span>
+        <span class="mj-project-meta"><span><small>Warszawa · Praga Północ</small><strong>Bohema — Praga Północ</strong></span><span class="mj-gallery-hint">Zobacz galerię</span></span>
+      </button></div></section>
     <section class="light-break light-break--wide light-scene mj-home-quote" aria-label="Myśl o dobrym wnętrzu"><img src="atelier-panorama-v2.webp" alt="" loading="lazy" decoding="async"><span class="light-shadow" aria-hidden="true"></span><div class="light-break-copy"><p class="light-break-line">Najlepszy projekt to ten,<br>w którym po prostu dobrze się żyje.</p></div></section>
     <section class="mj-home-offer mj-home-screen" id="oferta" aria-labelledby="home-offer-title">
       <header class="mj-home-offer-head"><p class="eyebrow">ZAKRES WSPÓŁPRACY</p><h2 id="home-offer-title">Oferta</h2></header>
@@ -162,7 +174,18 @@
 
 
 
-<script src="script.js?v=20261116"></script>
+
+<dialog class="gallery-modal" id="galleryModal" aria-labelledby="galleryTitle" tabindex="-1">
+  <h2 class="portfolio-sr-only" id="galleryTitle">Galeria realizacji</h2>
+  <div class="gallery-counter" aria-live="polite" aria-atomic="true"><span id="galleryCurrent">01</span> / <span id="galleryTotal">09</span></div>
+  <button class="gallery-close" type="button" aria-label="Zamknij galerię"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+  <button class="gallery-nav gallery-prev" type="button" aria-label="Poprzednie zdjęcie"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 5-7 7 7 7"/></svg></button>
+  <figure class="gallery-stage"><img id="galleryImage" alt="" decoding="async"><figcaption id="galleryCaption"></figcaption></figure>
+  <button class="gallery-nav gallery-next" type="button" aria-label="Następne zdjęcie"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 5 7 7-7 7"/></svg></button>
+  <div class="gallery-thumbs" id="galleryThumbs" aria-label="Zdjęcia realizacji"></div>
+</dialog>
+
+<script src="script.js?v=20261201"></script>
 <script src="revision.js?v=20261116"></script>
 <script src="light-scenes.js?v=20261116"></script>
 <script src="quiet-light.js?v=20261116-3"></script>
