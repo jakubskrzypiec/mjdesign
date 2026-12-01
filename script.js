@@ -74,25 +74,39 @@ const galleries = {
     "title": "Saska Kępa",
     "images": [
       "realizacje/saska-kepa-01.webp",
+      "realizacje/saska-kepa-10.webp",
       "realizacje/saska-kepa-02.webp",
       "realizacje/saska-kepa-03.webp",
+      "realizacje/saska-kepa-11.webp",
       "realizacje/saska-kepa-04.webp",
       "realizacje/saska-kepa-05.webp",
+      "realizacje/saska-kepa-12.webp",
+      "realizacje/saska-kepa-13.webp",
       "realizacje/saska-kepa-06.webp",
       "realizacje/saska-kepa-07.webp",
       "realizacje/saska-kepa-08.webp",
-      "realizacje/saska-kepa-09.webp"
+      "realizacje/saska-kepa-14.webp",
+      "realizacje/saska-kepa-15.webp",
+      "realizacje/saska-kepa-09.webp",
+      "realizacje/saska-kepa-16.webp"
     ],
     "alts": [
       "Salon z zieloną sofą, ceglaną ścianą i biblioteczką",
+      "Salon z zieloną sofą i ceglaną ścianą — widok od strony jadalni",
       "Otwarta strefa dzienna z widokiem na kuchnię i jadalnię",
       "Jadalnia z okrągłym drewnianym stołem przy kuchni",
+      "Jadalnia z okrągłym stołem i czarnymi krzesłami — ujęcie pionowe",
       "Fotel w kratę i drewniane zabudowy w salonie",
       "Sypialnia ze wzorzystą tapetą i drewnianą ławką",
+      "Sypialnia ze wzorzystą tapetą — widok na łóżko i garderobę",
+      "Sypialnia z granatowym zagłówkiem — ujęcie pionowe",
       "Łazienka z prysznicem i płytkami o geometrycznym wzorze",
       "Strefa umywalki i prysznica w szarej łazience",
       "Jasna łazienka z okrągłym lustrem i wzorzystą podłogą",
-      "Gabinet z biurkiem przy oknie, sofą i tapetą w kratę"
+      "Jasna łazienka z drewnianą szafką i wzorzystą podłogą",
+      "Detal umywalki, okrągłego lustra i drewnianej szafki",
+      "Gabinet z biurkiem przy oknie, sofą i tapetą w kratę",
+      "Gabinet z biurkiem przy oknie — zbliżenie na strefę pracy"
     ]
   },
   "2": {
@@ -101,48 +115,80 @@ const galleries = {
       "realizacje/mokotow-01.webp",
       "realizacje/mokotow-02.webp",
       "realizacje/mokotow-03.webp",
+      "realizacje/mokotow-10.webp",
+      "realizacje/mokotow-11.webp",
+      "realizacje/mokotow-12.webp",
+      "realizacje/mokotow-13.webp",
       "realizacje/mokotow-04.webp",
+      "realizacje/mokotow-14.webp",
       "realizacje/mokotow-05.webp",
       "realizacje/mokotow-06.webp",
+      "realizacje/mokotow-15.webp",
       "realizacje/mokotow-07.webp",
+      "realizacje/mokotow-16.webp",
       "realizacje/mokotow-08.webp",
-      "realizacje/mokotow-09.webp"
+      "realizacje/mokotow-09.webp",
+      "realizacje/mokotow-17.webp"
     ],
     "alts": [
       "Salon i jadalnia z podłogą w jodełkę oraz kolorowym dywanem",
       "Drewniany stół i niebieskie krzesła na tle jasnej kuchni",
       "Szara sofa, zielony fotel i kolorowy dywan w salonie",
+      "Jadalnia przy oknie z widokiem na drewniane zabudowy kuchenne",
+      "Zielony fotel i stolik na tle okna w salonie",
+      "Szara sofa i kolorowy dywan — drugie ujęcie salonu",
+      "Salon z widokiem na jadalnię i hol z roślinną tapetą",
       "Detal jadalni z drewnianymi i niebieskimi krzesłami",
+      "Kwiaty i szkło na drewnianym stole w jadalni",
       "Lampa i kwiaty na parapecie w salonie",
       "Hol z roślinną tapetą, komodą i wysokim lustrem",
+      "Wysokie lustro i drewniana komoda w holu",
       "Łazienka z drewnianą szafką i okrągłym lustrem",
+      "Łazienka z drewnianą szafką i prysznicem — drugie ujęcie",
       "Umywalka na tle tapety z roślinnym wzorem",
-      "Sypialnia z białą sztukaterią, drewnianym biurkiem i zasłonami"
+      "Sypialnia z białą sztukaterią, drewnianym biurkiem i zasłonami",
+      "Sypialnia z jasną zabudową i zasłonami — widok na łóżko"
     ]
   },
   "3": {
     "title": "Bohema — Praga Północ",
     "images": [
       "realizacje/bohema-01.webp",
+      "realizacje/bohema-10.webp",
+      "realizacje/bohema-11.webp",
       "realizacje/bohema-02.webp",
       "realizacje/bohema-03.webp",
+      "realizacje/bohema-12.webp",
       "realizacje/bohema-04.webp",
       "realizacje/bohema-05.webp",
+      "realizacje/bohema-13.webp",
       "realizacje/bohema-06.webp",
+      "realizacje/bohema-14.webp",
       "realizacje/bohema-07.webp",
+      "realizacje/bohema-15.webp",
       "realizacje/bohema-08.webp",
-      "realizacje/bohema-09.webp"
+      "realizacje/bohema-16.webp",
+      "realizacje/bohema-09.webp",
+      "realizacje/bohema-17.webp"
     ],
     "alts": [
       "Salon z jasną sofą, zielonym fotelem i roślinną tapetą",
+      "Salon z zielonym fotelem i jasną sofą — widok od wejścia",
+      "Salon z zieloną ścianą i lustrzaną zabudową",
       "Lustrzana zabudowa odbijająca salon i zieloną ścianę",
       "Jadalnia z czerwonymi krzesłami przy oknie",
+      "Jadalnia z czerwonymi krzesłami — ujęcie pionowe",
       "Detal jasnej sofy, roślin i drewnianych listew",
       "Sypialnia z granatowym zagłówkiem i ścianą za łóżkiem",
+      "Detal granatowego zagłówka i złotej lampy w sypialni",
       "Detal sypialni ze złotą lampą i stolikiem przy łóżku",
+      "Kuchnia z drewnianymi frontami i szarym blatem — ujęcie pionowe",
       "Kuchnia z drewnianymi frontami, szarym blatem i czarnymi akcentami",
+      "Kuchnia z drewnianymi frontami — widok od wejścia",
       "Detal kuchni z drewnianymi deskami i słojem cytryn",
-      "Łazienka z zielonymi płytkami i okrągłym lustrem"
+      "Półki, blat i drewniane akcenty w kuchni",
+      "Łazienka z zielonymi płytkami i okrągłym lustrem",
+      "Łazienka z zielonymi płytkami — widok od wejścia"
     ]
   }
 };
