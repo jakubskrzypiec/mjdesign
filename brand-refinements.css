@@ -1,0 +1,10 @@
+/* Show the original M/J mark, with the small lettering outside the frame. */
+.logo-monogram {display:block;position:relative;width:66px;height:63.3px;overflow:hidden;flex:none}
+body .logo-monogram img {position:absolute;left:-44.2308%;top:-6.015%;width:215.3846%;height:152.6316%;max-width:none;max-height:none;object-fit:fill;margin:0}
+body .site-header .brand {width:80px;height:66px}
+.brand>.logo-monogram {grid-area:1/1}
+.footer-brand>.logo-monogram,.mj-home-footer-brand .logo-monogram {width:88px;height:84.4px;margin-bottom:22px}
+@media(max-width:680px) {
+ body .site-header .brand {width:62px;height:56px}
+ .brand>.logo-monogram {width:54px;height:51.8px}
+}
