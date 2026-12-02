@@ -4,7 +4,7 @@ body .mj-home-projects .mj-project-grid {flex:none;height:auto;grid-template-col
 body .mj-home-projects .mj-project:first-child {grid-row:auto}
 body .mj-home-projects .mj-project {height:auto;aspect-ratio:4/5}
 body .mj-home-projects .mj-gallery-hint {display:none}
-body.client-subpage .mj-project-row .mj-project-image img {height:auto!important;aspect-ratio:4/3}
+body.client-subpage .mj-project-row .mj-project-image img {height:auto!important;aspect-ratio:3/2}
 body .mj-home-projects .mj-project {cursor:pointer;text-align:left;font:inherit}
 body .mj-home-projects .mj-project-meta small {display:block;font-size:14px;letter-spacing:.02em}
 body .mj-home-projects .mj-project-meta strong {display:block;font-size:clamp(20px,2vw,30px);line-height:1.2}
@@ -39,7 +39,7 @@ dialog.gallery-modal .gallery-thumbs button:focus-visible {outline:2px solid #ff
 @media(max-width:760px) {
  body .mj-home-projects {height:auto;min-height:0}
  body .mj-home-projects .mj-project-grid {height:auto;grid-template-columns:1fr;grid-template-rows:none;grid-auto-rows:auto;gap:24px}
- body.client-subpage .mj-project-row .mj-project-image img {aspect-ratio:4/5}
+ body.client-subpage .mj-project-row .mj-project-image img {aspect-ratio:3/2}
  body .mj-home-projects .mj-project:first-child {grid-row:auto}
  body .mj-home-projects .mj-project-meta {left:20px;right:20px;bottom:20px}
  body .mj-home-projects .mj-project-meta small {font-size:14px}

@@ -112,8 +112,8 @@ const galleries = {
   "2": {
     "title": "Mokotów — kamienica",
     "images": [
-      "realizacje/mokotow-01.webp",
       "realizacje/mokotow-02.webp",
+      "realizacje/mokotow-01.webp",
       "realizacje/mokotow-03.webp",
       "realizacje/mokotow-10.webp",
       "realizacje/mokotow-11.webp",
@@ -131,8 +131,8 @@ const galleries = {
       "realizacje/mokotow-17.webp"
     ],
     "alts": [
-      "Salon i jadalnia z podłogą w jodełkę oraz kolorowym dywanem",
       "Drewniany stół i niebieskie krzesła na tle jasnej kuchni",
+      "Salon i jadalnia z podłogą w jodełkę oraz kolorowym dywanem",
       "Szara sofa, zielony fotel i kolorowy dywan w salonie",
       "Jadalnia przy oknie z widokiem na drewniane zabudowy kuchenne",
       "Zielony fotel i stolik na tle okna w salonie",
@@ -153,9 +153,9 @@ const galleries = {
   "3": {
     "title": "Bohema — Praga Północ",
     "images": [
+      "realizacje/bohema-11.webp",
       "realizacje/bohema-01.webp",
       "realizacje/bohema-10.webp",
-      "realizacje/bohema-11.webp",
       "realizacje/bohema-02.webp",
       "realizacje/bohema-03.webp",
       "realizacje/bohema-12.webp",
@@ -172,9 +172,9 @@ const galleries = {
       "realizacje/bohema-17.webp"
     ],
     "alts": [
+      "Salon z zieloną ścianą i lustrzaną zabudową",
       "Salon z jasną sofą, zielonym fotelem i roślinną tapetą",
       "Salon z zielonym fotelem i jasną sofą — widok od wejścia",
-      "Salon z zieloną ścianą i lustrzaną zabudową",
       "Lustrzana zabudowa odbijająca salon i zieloną ścianę",
       "Jadalnia z czerwonymi krzesłami przy oknie",
       "Jadalnia z czerwonymi krzesłami — ujęcie pionowe",
